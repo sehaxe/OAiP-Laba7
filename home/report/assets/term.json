@@ -1,0 +1,185 @@
+{
+  "1": {
+    "title": "sehaxe@cachyos: ~/OAiP-Laba7/home",
+    "dir": "~/OAiP-Laba7/home",
+    "runs": [
+      {
+        "cmd": "./1/main",
+        "lines": [
+          {
+            "echo": {
+              "prompt": "Строка: ",
+              "input": "one two three"
+            }
+          },
+          {
+            "echo": {
+              "prompt": "k (1..100): ",
+              "input": "2"
+            }
+          },
+          {
+            "out": "Результат: one three"
+          }
+        ]
+      },
+      {
+        "cmd": "./1/main",
+        "lines": [
+          {
+            "echo": {
+              "prompt": "Строка: ",
+              "input": "a b"
+            }
+          },
+          {
+            "echo": {
+              "prompt": "k (1..100): ",
+              "input": "1"
+            }
+          },
+          {
+            "out": "Результат: b"
+          }
+        ]
+      }
+    ]
+  },
+  "2": {
+    "title": "sehaxe@cachyos: ~/OAiP-Laba7/home",
+    "dir": "~/OAiP-Laba7/home",
+    "runs": [
+      {
+        "cmd": "./2/main",
+        "lines": [
+          {
+            "echo": {
+              "prompt": "Строка S: ",
+              "input": "abcabc"
+            }
+          },
+          {
+            "echo": {
+              "prompt": "Строка S0: ",
+              "input": "X"
+            }
+          },
+          {
+            "echo": {
+              "prompt": "Символ C: ",
+              "input": "a"
+            }
+          },
+          {
+            "out": "Результат: aXbcaXbc"
+          }
+        ]
+      },
+      {
+        "cmd": "./2/main",
+        "lines": [
+          {
+            "echo": {
+              "prompt": "Строка S: ",
+              "input": "hi"
+            }
+          },
+          {
+            "echo": {
+              "prompt": "Строка S0: ",
+              "input": "!"
+            }
+          },
+          {
+            "echo": {
+              "prompt": "Символ C: ",
+              "input": "i"
+            }
+          },
+          {
+            "out": "Результат: hi!"
+          }
+        ]
+      }
+    ]
+  },
+  "3": {
+    "title": "sehaxe@cachyos: ~/OAiP-Laba7/home",
+    "dir": "~/OAiP-Laba7/home",
+    "runs": [
+      {
+        "cmd": "./3/main",
+        "lines": [
+          {
+            "echo": {
+              "prompt": "Количество строк n (1..20): ",
+              "input": "3"
+            }
+          },
+          {
+            "echo": {
+              "prompt": "Строка 1: ",
+              "input": "aa bb"
+            }
+          },
+          {
+            "echo": {
+              "prompt": "Строка 2: ",
+              "input": "hello"
+            }
+          },
+          {
+            "echo": {
+              "prompt": "Строка 3: ",
+              "input": "cat"
+            }
+          },
+          {
+            "out": "Результат:"
+          },
+          {
+            "out": "hello"
+          },
+          {
+            "out": "cat"
+          },
+          {
+            "out": "aa bb"
+          }
+        ]
+      },
+      {
+        "cmd": "./3/main",
+        "lines": [
+          {
+            "echo": {
+              "prompt": "Количество строк n (1..20): ",
+              "input": "2"
+            }
+          },
+          {
+            "echo": {
+              "prompt": "Строка 1: ",
+              "input": "x"
+            }
+          },
+          {
+            "echo": {
+              "prompt": "Строка 2: ",
+              "input": "long word"
+            }
+          },
+          {
+            "out": "Результат:"
+          },
+          {
+            "out": "long word"
+          },
+          {
+            "out": "x"
+          }
+        ]
+      }
+    ]
+  }
+}
