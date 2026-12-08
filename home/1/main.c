@@ -12,7 +12,7 @@ static void delete_kth_word(char *s, int k)
 {
     int len = text_len(s);
     int i = 0, word = 0, out = 0;
-    char *res = xmalloc((size_t)len + 1);
+    char *res = xmalloc(len + 1);
 
     while (s[i] != '\0') {
         int start, end;

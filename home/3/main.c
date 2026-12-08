@@ -54,7 +54,7 @@ int main(void)
     char **rows;
 
     read_int("Количество строк n (1..20): ", 1, 20, &n);
-    rows = xmalloc((size_t)n * sizeof(char *));
+    rows = xmalloc(n * sizeof(char *));
     for (i = 0; i < n; i++) {
         char prompt[32];
         snprintf(prompt, sizeof prompt, "Строка %d: ", i + 1);

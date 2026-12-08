@@ -69,7 +69,7 @@ static inline char *read_text(const char *prompt)
 
     read_line(prompt, buf, sizeof buf);
     len = text_len(buf);
-    s = xmalloc((size_t)len + 1);
+    s = xmalloc(len + 1);
     text_copy(s, buf);
     return s;
 }

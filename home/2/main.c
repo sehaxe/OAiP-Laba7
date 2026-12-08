@@ -12,7 +12,7 @@ static void insert_after_char(const char *s, char c, const char *s0)
     for (i = 0; i < len; i++)
         if (s[i] == c) count++;
 
-    res = xmalloc((size_t)len + (size_t)count * (size_t)len0 + 1);
+    res = xmalloc(len + count * len0 + 1);
     for (i = 0; i < len; i++) {
         res[p++] = s[i];
         if (s[i] == c) {
